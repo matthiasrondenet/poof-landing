@@ -33,4 +33,4 @@ When the app changes what it collects, update `poof/docs/PRIVACY.md`, `poof/docs
 
 ## Deployment
 
-Pushing to `main` deploys to GitHub Pages (`.github/workflows/deploy.yml`). The workflow sets `VITE_BASE=/poof-landing/`; use `/` with a custom domain.
+Pushing to `main` deploys to GitHub Pages (`.github/workflows/deploy.yml`). The site is served from the custom domain `poof.yasd.io` (CNAME `poof` → `matthiasrondenet.github.io` at Hostinger, custom domain set in the repo's Pages settings), so the workflow builds with `VITE_BASE=/`. The domain is read from the Pages settings, not from a `CNAME` file, because the deploy uses GitHub Actions.
