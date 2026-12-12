@@ -169,8 +169,8 @@ export const DocPage: React.FC<{ copy: DocCopy }> = ({ copy }) => {
                 )}
                 {block.items && (
                   <ul>
-                    {block.items.map((item) => (
-                      <li key={item}>
+                    {block.items.map((item, i) => (
+                      <li key={i}>
                         <Rich text={item} />
                       </li>
                     ))}

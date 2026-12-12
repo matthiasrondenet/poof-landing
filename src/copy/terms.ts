@@ -21,18 +21,18 @@ export const terms: Localized<DocCopy> = {
         id: 'use',
         title: 'Using Poof!',
         items: [
-          'What it does :: Poof! turns an idea, spoken or typed, into coloring pages. You can save them on the device and print them for personal, non-commercial use.',
-          'What not to ask :: Do not try to make violent, sexual, hateful or otherwise harmful pictures, or pictures of real people meant to mock or harm them. Ideas are checked, and blocked ones are not drawn.',
-          'Fair use :: Do not try to get around the limits, the checks or the token system, overload the service, or use bots.',
+          [{ strong: "What it does" }, " — Poof! turns an idea, spoken or typed, into coloring pages. You can save them on the device and print them for personal, non-commercial use."],
+          [{ strong: "What not to ask" }, " — Do not try to make violent, sexual, hateful or otherwise harmful pictures, or pictures of real people meant to mock or harm them. Ideas are checked, and blocked ones are not drawn."],
+          [{ strong: "Fair use" }, " — Do not try to get around the limits, the checks or the token system, overload the service, or use bots."],
         ],
       },
       {
         id: 'tokens',
         title: 'Tokens',
         items: [
-          'Cost :: Each coloring page uses one token. A token is returned if a page could not be created.',
-          'Free tokens :: A new device gets a few free tokens, and a new account gets welcome tokens. We may change these amounts.',
-          'No cash value :: Tokens cannot be exchanged, transferred or sold, and they are not money. Nothing in the app is sold for real money today. If that changes, the prices and the rules will be shown clearly, behind the parent gate, before any purchase.',
+          [{ strong: "Cost" }, " — Each coloring page uses one token. A token is returned if a page could not be created."],
+          [{ strong: "Free tokens" }, " — A new device gets a few free tokens, and a new account gets welcome tokens. We may change these amounts."],
+          [{ strong: "No cash value" }, " — Tokens cannot be exchanged, transferred or sold, and they are not money. Nothing in the app is sold for real money today. If that changes, the prices and the rules will be shown clearly, behind the parent gate, before any purchase."],
         ],
       },
       {
@@ -94,18 +94,18 @@ export const terms: Localized<DocCopy> = {
         id: 'use',
         title: 'Utiliser Poof!',
         items: [
-          'Ce qu’elle fait :: Poof! transforme une idée, dite ou écrite, en coloriages. Vous pouvez les enregistrer sur l’appareil et les imprimer pour un usage personnel et non commercial.',
-          'Ce qu’il ne faut pas demander :: N’essayez pas de créer des images violentes, sexuelles, haineuses ou nuisibles, ni des images de personnes réelles destinées à se moquer d’elles ou leur nuire. Les idées sont vérifiées, et celles qui sont bloquées ne sont pas dessinées.',
-          'Usage loyal :: Ne cherchez pas à contourner les limites, les vérifications ou le système de jetons, à surcharger le service ou à utiliser des robots.',
+          [{ strong: "Ce qu’elle fait" }, " — Poof! transforme une idée, dite ou écrite, en coloriages. Vous pouvez les enregistrer sur l’appareil et les imprimer pour un usage personnel et non commercial."],
+          [{ strong: "Ce qu’il ne faut pas demander" }, " — N’essayez pas de créer des images violentes, sexuelles, haineuses ou nuisibles, ni des images de personnes réelles destinées à se moquer d’elles ou leur nuire. Les idées sont vérifiées, et celles qui sont bloquées ne sont pas dessinées."],
+          [{ strong: "Usage loyal" }, " — Ne cherchez pas à contourner les limites, les vérifications ou le système de jetons, à surcharger le service ou à utiliser des robots."],
         ],
       },
       {
         id: 'tokens',
         title: 'Jetons',
         items: [
-          'Coût :: Chaque coloriage utilise un jeton. Un jeton est rendu si une page n’a pas pu être créée.',
-          'Jetons gratuits :: Un nouvel appareil reçoit quelques jetons gratuits, et un nouveau compte des jetons de bienvenue. Nous pouvons modifier ces quantités.',
-          'Sans valeur monétaire :: Les jetons ne sont ni échangeables, ni transférables, ni vendables, et ce n’est pas de l’argent. Rien n’est vendu contre de l’argent réel dans l’application aujourd’hui. Si cela change, les prix et les règles seront affichés clairement, derrière le contrôle parental, avant tout achat.',
+          [{ strong: "Coût" }, " — Chaque coloriage utilise un jeton. Un jeton est rendu si une page n’a pas pu être créée."],
+          [{ strong: "Jetons gratuits" }, " — Un nouvel appareil reçoit quelques jetons gratuits, et un nouveau compte des jetons de bienvenue. Nous pouvons modifier ces quantités."],
+          [{ strong: "Sans valeur monétaire" }, " — Les jetons ne sont ni échangeables, ni transférables, ni vendables, et ce n’est pas de l’argent. Rien n’est vendu contre de l’argent réel dans l’application aujourd’hui. Si cela change, les prix et les règles seront affichés clairement, derrière le contrôle parental, avant tout achat."],
         ],
       },
       {

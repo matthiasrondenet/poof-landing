@@ -7,13 +7,15 @@ export interface Table {
   rows: string[][];
 }
 
-// A section of a legal page. In `items`, "Label :: text" renders the label in bold.
+export type RichText = string | (string | { strong: string })[];
+
+// A section of a legal page.
 export interface Block {
   id: string;
   title: string;
   paragraphs?: string[];
   table?: Table;
-  items?: string[];
+  items?: RichText[];
   after?: string[];
 }
 
