@@ -8,14 +8,12 @@ import { Layout } from './Layout.tsx';
 import { Rich } from './Rich.tsx';
 
 export const LegalHero: React.FC<{
-  eyebrow: string;
   title: string;
   lead: string;
   meta?: string;
-}> = ({ eyebrow, title, lead, meta }) => (
+}> = ({ title, lead, meta }) => (
   <section className="legal-hero">
     <div className="wrap">
-      <span className="eyebrow">{eyebrow}</span>
       <h1>{title}</h1>
       <p className="lede wide-lede">{lead}</p>
       {meta && (
@@ -104,7 +102,6 @@ export const DocPage: React.FC<{ copy: DocCopy }> = ({ copy }) => {
   return (
     <Layout>
       <LegalHero
-        eyebrow={copy.eyebrow}
         title={copy.title}
         lead={copy.lead}
         meta={`${copy.updated} : ${LAST_UPDATED[lang]}`}
@@ -114,7 +111,11 @@ export const DocPage: React.FC<{ copy: DocCopy }> = ({ copy }) => {
           <nav className="toc" aria-label={copy.tocLabel}>
             <h4>{copy.tocLabel}</h4>
             {toc.map((item) => (
-              <a key={item.id} href={`#${item.id}`} className={active === item.id ? 'on' : undefined}>
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                className={active === item.id ? 'on' : undefined}
+              >
                 {item.title}
               </a>
             ))}
@@ -144,7 +145,9 @@ export const DocPage: React.FC<{ copy: DocCopy }> = ({ copy }) => {
                   <span className="n">{String(index + 1).padStart(2, '0')}</span>
                   {block.title}
                 </h2>
-                {block.paragraphs?.map((p) => <p key={p}>{p}</p>)}
+                {block.paragraphs?.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
                 {block.table && (
                   <div className="tbl">
                     <table>
@@ -158,8 +161,10 @@ export const DocPage: React.FC<{ copy: DocCopy }> = ({ copy }) => {
                       <tbody>
                         {block.table.rows.map((row) => (
                           <tr key={row[0]}>
-                            {row.map((cell) => (
-                              <td key={cell}>{cell}</td>
+                            {row.map((cell, column) => (
+                              <td key={cell} data-label={block.table?.head[column]}>
+                                {cell}
+                              </td>
                             ))}
                           </tr>
                         ))}
@@ -176,7 +181,9 @@ export const DocPage: React.FC<{ copy: DocCopy }> = ({ copy }) => {
                     ))}
                   </ul>
                 )}
-                {block.after?.map((p) => <p key={p}>{p}</p>)}
+                {block.after?.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
               </section>
             ))}
           </article>

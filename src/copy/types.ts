@@ -28,7 +28,6 @@ export interface Tldr {
 export interface DocCopy {
   documentTitle: string;
   description: string;
-  eyebrow: string;
   title: string;
   lead: string;
   tocLabel: string;

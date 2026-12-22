@@ -4,7 +4,6 @@ export const terms: Localized<DocCopy> = {
   en: {
     documentTitle: 'Terms of use — Poof!',
     description: 'The rules for using Poof!, the coloring page app for kids and their families.',
-    eyebrow: 'Legal',
     title: 'Terms of use',
     lead: 'The rules for using Poof!, written to be read by a parent.',
     tocLabel: 'On this page',
@@ -77,7 +76,6 @@ export const terms: Localized<DocCopy> = {
     documentTitle: 'Conditions d’utilisation — Poof!',
     description:
       'Les règles d’utilisation de Poof!, l’application de coloriages pour les enfants et leur famille.',
-    eyebrow: 'Mentions légales',
     title: 'Conditions d’utilisation',
     lead: 'Les règles d’utilisation de Poof!, écrites pour être lues par un parent.',
     tocLabel: 'Sur cette page',

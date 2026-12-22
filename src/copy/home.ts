@@ -31,30 +31,28 @@ export interface HomeCopy {
   sheetName: string;
   sheetAge: string;
   artLabel: string;
+  shapeNames: string[];
+  notifyCta: string;
+  notifySubject: string;
+  notifyNote: string;
+  writeUs: string;
+  gateRight: string;
+  gateWrong: string;
   crayonsLabel: string;
   crayonsGroup: string;
   crayonNames: string[];
-  howEyebrow: string;
   howTitle: string;
   howSub: string;
   steps: Step[];
-  ideasEyebrow: string;
   ideasTitle: string;
   ideasSub: string;
   ideaMeta: string;
   ideas: string[];
-  parentsEyebrow: string;
   parentsTitle: string;
   parentsSub: string;
   gateTitle: string;
   gateText: string;
   promises: Titled[];
-  tokensEyebrow: string;
-  tokensTitle: string;
-  tokensSub: string;
-  tokens: { big: string; unit: string; title: string; text: string }[];
-  tokensFine: string;
-  faqEyebrow: string;
   faqTitle: string;
   faqSub: string;
   faq: Faq[];
@@ -88,10 +86,26 @@ export const home: Localized<HomeCopy> = {
     sheetName: 'Name: ____________',
     sheetAge: 'Age: ___',
     artLabel: 'Line drawing of a dinosaur wearing a party hat. Tap a shape to color it.',
+    shapeNames: [
+      'Color the sun',
+      'Color the dinosaur',
+      'Color the first plate',
+      'Color the second plate',
+      'Color the third plate',
+      'Color the party hat',
+      'Color the pompom',
+      'Color the big spot',
+      'Color the small spot',
+    ],
+    notifyCta: 'Email me at launch',
+    notifySubject: 'Tell me when Poof! is out',
+    notifyNote: 'Your address is only used to tell you about the launch.',
+    writeUs: 'Write to us',
+    gateRight: 'Right: the grown-up can go on.',
+    gateWrong: 'Not quite: the app stays locked.',
     crayonsLabel: 'Tap to color',
     crayonsGroup: 'Pick a crayon',
     crayonNames: ['Coral', 'Sun', 'Mint', 'Sky', 'Pink', 'Eraser'],
-    howEyebrow: 'How it works',
     howTitle: 'Three steps from idea to fridge door',
     howSub: 'No setup for the fun part: your child says it, picks one, and the grown-up prints it.',
     steps: [
@@ -111,7 +125,6 @@ export const home: Localized<HomeCopy> = {
         text: 'Send it to your printer or save it. Every page stays in the gallery on the phone, ready to color again.',
       },
     ],
-    ideasEyebrow: 'Anything they can imagine',
     ideasTitle: 'If they can say it, Poof can draw it',
     ideasSub: 'Simple, thick outlines sized for little hands and big crayons.',
     ideaMeta: 'Example prompt',
@@ -121,7 +134,6 @@ export const home: Localized<HomeCopy> = {
       'a little fish blowing bubbles',
       'a castle with a flag on top',
     ],
-    parentsEyebrow: 'For parents',
     parentsTitle: 'Built for kids, kept by grown-ups',
     parentsSub:
       'Poof gives your child one thing to do: make coloring pages. Settings, sign-in and anything that leaves the app stay with you.',
@@ -145,33 +157,8 @@ export const home: Localized<HomeCopy> = {
         text: 'Voice recognition runs on the device. The audio is never sent to us or to anyone else.',
       },
     ],
-    tokensEyebrow: 'Tokens',
-    tokensTitle: 'One token, one page',
-    tokensSub: 'Poof is free to try. Each coloring page uses a token, and every token buys two drawings to choose from.',
-    tokens: [
-      {
-        big: '1',
-        unit: 'token',
-        title: 'One coloring page',
-        text: 'Two drawings to pick from, then save or print.',
-      },
-      {
-        big: '↩',
-        unit: '',
-        title: 'Given back on failure',
-        text: 'If a page can’t be made, the token comes back automatically.',
-      },
-      {
-        big: '✓',
-        unit: '',
-        title: 'Free to try',
-        text: 'A new phone starts with a few free tokens. Nothing is for sale in the app yet.',
-      },
-    ],
-    tokensFine: 'Nothing is sold in the app today. If that changes, prices are shown behind the grown-up check.',
-    faqEyebrow: 'FAQ',
     faqTitle: 'Questions parents ask',
-    faqSub: 'Can’t find yours? Write to us at the address in the footer.',
+    faqSub: 'Can’t find yours?',
     faq: [
       {
         question: 'Does my child need to read or type?',
@@ -200,11 +187,17 @@ export const home: Localized<HomeCopy> = {
       },
       {
         question: 'Which languages does Poof understand?',
-        answer: 'English and French. The app follows the phone’s language, and a parent can change it in Settings.',
+        answer:
+          'English and French. The app follows the phone’s language, and a parent can change it in Settings.',
+      },
+      {
+        question: 'Is it free? What is a token?',
+        answer:
+          'Poof is free to try: a new phone starts with a few free tokens. Each coloring page uses one token and gives two drawings to choose from. Nothing is sold in the app today. If that changes, prices are shown behind the grown-up check.',
       },
     ],
     finalTitle: 'What will they dream up first?',
-    finalText: 'Poof is coming to Android. Questions in the meantime? Write to us.',
+    finalText: 'Poof is coming to Android. Questions in the meantime?',
     menu: 'Menu',
     footTagline: 'Magic coloring pages for kids, made in France.',
     footApp: 'App',
@@ -230,13 +223,31 @@ export const home: Localized<HomeCopy> = {
     sheetRight: 'A4 · prêt à imprimer',
     sheetName: 'Prénom : ____________',
     sheetAge: 'Âge : ___',
-    artLabel: 'Dessin au trait d’un dinosaure avec un chapeau de fête. Touchez une forme pour la colorier.',
+    artLabel:
+      'Dessin au trait d’un dinosaure avec un chapeau de fête. Touchez une forme pour la colorier.',
+    shapeNames: [
+      'Colorier le soleil',
+      'Colorier le dinosaure',
+      'Colorier la première plaque',
+      'Colorier la deuxième plaque',
+      'Colorier la troisième plaque',
+      'Colorier le chapeau',
+      'Colorier le pompon',
+      'Colorier la grande tache',
+      'Colorier la petite tache',
+    ],
+    notifyCta: 'Me prévenir par e-mail',
+    notifySubject: 'Prévenez-moi à la sortie de Poof!',
+    notifyNote: 'Votre adresse ne sert qu’à vous annoncer la sortie.',
+    writeUs: 'Écrivez-nous',
+    gateRight: 'Bravo : l’adulte peut continuer.',
+    gateWrong: 'Raté : l’app reste verrouillée.',
     crayonsLabel: 'Touchez pour colorier',
     crayonsGroup: 'Choisir un crayon',
     crayonNames: ['Corail', 'Soleil', 'Menthe', 'Ciel', 'Rose', 'Gomme'],
-    howEyebrow: 'Comment ça marche',
     howTitle: 'Trois étapes de l’idée à la porte du frigo',
-    howSub: 'Rien à régler pour la partie amusante : l’enfant le dit, en choisit un, et l’adulte l’imprime.',
+    howSub:
+      'Rien à régler pour la partie amusante : l’enfant le dit, en choisit un, et l’adulte l’imprime.',
     steps: [
       {
         who: 'Enfant',
@@ -254,7 +265,6 @@ export const home: Localized<HomeCopy> = {
         text: 'Envoyez-la à l’imprimante ou enregistrez-la. Chaque page reste dans la galerie du téléphone, prête à être recoloriée.',
       },
     ],
-    ideasEyebrow: 'Tout ce qu’ils imaginent',
     ideasTitle: 'S’ils peuvent le dire, Poof peut le dessiner',
     ideasSub: 'Des contours simples et épais, faits pour les petites mains et les gros crayons.',
     ideaMeta: 'Exemple de demande',
@@ -264,12 +274,12 @@ export const home: Localized<HomeCopy> = {
       'un petit poisson qui fait des bulles',
       'un château avec un drapeau en haut',
     ],
-    parentsEyebrow: 'Pour les parents',
     parentsTitle: 'Pensée pour les enfants, tenue par les adultes',
     parentsSub:
       'Poof donne une seule chose à faire à votre enfant : créer des coloriages. Les réglages, la connexion et tout ce qui sort de l’app restent pour vous.',
     gateTitle: 'Le contrôle parental',
-    gateText: 'Avant une action d’adulte, Poof pose une question à laquelle les petits ne savent pas encore répondre.',
+    gateText:
+      'Avant une action d’adulte, Poof pose une question à laquelle les petits ne savent pas encore répondre.',
     promises: [
       {
         title: 'Vérifié avant de dessiner',
@@ -288,35 +298,8 @@ export const home: Localized<HomeCopy> = {
         text: 'La reconnaissance vocale tourne sur l’appareil. Le son n’est jamais envoyé ni à nous ni à personne d’autre.',
       },
     ],
-    tokensEyebrow: 'Jetons',
-    tokensTitle: 'Un jeton, une page',
-    tokensSub:
-      'Poof s’essaie gratuitement. Chaque coloriage utilise un jeton, et chaque jeton offre deux dessins au choix.',
-    tokens: [
-      {
-        big: '1',
-        unit: 'jeton',
-        title: 'Un coloriage',
-        text: 'Deux dessins à choisir, puis on enregistre ou on imprime.',
-      },
-      {
-        big: '↩',
-        unit: '',
-        title: 'Rendu en cas d’échec',
-        text: 'Si une page ne peut pas être créée, le jeton revient automatiquement.',
-      },
-      {
-        big: '✓',
-        unit: '',
-        title: 'Gratuit pour essayer',
-        text: 'Un nouveau téléphone démarre avec quelques jetons offerts. Rien n’est en vente dans l’app pour l’instant.',
-      },
-    ],
-    tokensFine:
-      'Rien n’est vendu dans l’app aujourd’hui. Si cela change, les prix seront affichés derrière le contrôle parental.',
-    faqEyebrow: 'FAQ',
     faqTitle: 'Les questions des parents',
-    faqSub: 'Vous ne trouvez pas la vôtre ? Écrivez-nous à l’adresse en bas de page.',
+    faqSub: 'Vous ne trouvez pas la vôtre ?',
     faq: [
       {
         question: 'Mon enfant doit-il savoir lire ou écrire ?',
@@ -348,9 +331,14 @@ export const home: Localized<HomeCopy> = {
         answer:
           'Le français et l’anglais. L’app suit la langue du téléphone, et un parent peut la changer dans les Réglages.',
       },
+      {
+        question: 'Est-ce gratuit ? Qu’est-ce qu’un jeton ?',
+        answer:
+          'Poof s’essaie gratuitement : un nouveau téléphone démarre avec quelques jetons offerts. Chaque coloriage utilise un jeton et donne deux dessins au choix. Rien n’est vendu dans l’app aujourd’hui. Si cela change, les prix seront affichés derrière le contrôle parental.',
+      },
     ],
-    finalTitle: 'Qu’imagineront-ils en premier ?',
-    finalText: 'Poof arrive sur Android. Une question en attendant ? Écrivez-nous.',
+    finalTitle: 'Qu’imagineront-⁠ils en premier ?',
+    finalText: 'Poof arrive sur Android. Une question en attendant ?',
     menu: 'Menu',
     footTagline: 'Des coloriages magiques pour les enfants, faits en France.',
     footApp: 'L’app',

@@ -27,7 +27,7 @@ When the app changes what it collects, update `poof/docs/PRIVACY.md`, `poof/docs
 ## Before going live
 
 - Have the privacy policy and the terms checked by a lawyer (roadmap phase 19). They are drafts.
-- Set `VITE_PLAY_URL` at build time once the Play listing exists. Until then the Play badge shows "Coming soon".
+- Set `VITE_PLAY_URL` at build time once the Play listing exists. Until then the Play badge shows "Coming soon" and the buttons offer to email `SUPPORT_EMAIL` to be told at launch.
 - Check `SUPPORT_EMAIL` and `LAST_UPDATED` in `src/constants.ts`.
 - In the app, set `EXPO_PUBLIC_PRIVACY_URL` and `EXPO_PUBLIC_TERMS_URL` to the deployed `/privacy/` and `/terms/` URLs. In Play Console, use `/privacy/` as the privacy policy and `/delete-account/` as the account deletion URL.
 

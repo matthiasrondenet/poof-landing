@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { DEVELOPER, PATHS, PLAY_URL, SUPPORT_EMAIL } from '../constants.ts';
 import { common } from '../copy/common.ts';
 import { home } from '../copy/home.ts';
@@ -37,6 +37,13 @@ export const PlayBadge: React.FC = () => {
   );
 };
 
+// Until the Play listing exists, visitors can ask to be told by email.
+// eslint-disable-next-line react-refresh/only-export-components
+export const mailto = (subject?: string) =>
+  subject
+    ? `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}`
+    : `mailto:${SUPPORT_EMAIL}`;
+
 interface LayoutProps {
   children: React.ReactNode;
   home?: boolean;
@@ -48,6 +55,8 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
   const t = home[lang];
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const menuRef = useRef<HTMLButtonElement>(null);
   const anchor = (hash: string) => (isHome ? hash : `${PATHS.home}${hash}`);
 
   useEffect(() => {
@@ -61,6 +70,24 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
     };
   }, []);
 
+  useEffect(() => {
+    if (!menuOpen) return undefined;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setMenuOpen(false);
+      menuRef.current?.focus();
+    };
+    const onPointer = (event: PointerEvent) => {
+      if (!headerRef.current?.contains(event.target as Node)) setMenuOpen(false);
+    };
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onPointer);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.removeEventListener('pointerdown', onPointer);
+    };
+  }, [menuOpen]);
+
   const closeMenu = () => {
     setMenuOpen(false);
   };
@@ -71,7 +98,7 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
       <a className="skip-link" href="#main">
         {c.skip}
       </a>
-      <header className={scrolled ? 'top scrolled' : 'top'}>
+      <header ref={headerRef} className={scrolled ? 'top scrolled' : 'top'}>
         <div className="wrap">
           <a className="logo" href={PATHS.home} aria-label={c.homeLabel}>
             <Logo />
@@ -101,10 +128,11 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
               FR
             </button>
           </div>
-          <a className="btn sm" href={anchor('#download')}>
-            {c.getApp}
+          <a className="btn sm" href={PLAY_URL ? anchor('#download') : mailto(t.notifySubject)}>
+            {PLAY_URL ? c.getApp : c.notify}
           </a>
           <button
+            ref={menuRef}
             type="button"
             className="menu-btn"
             aria-expanded={menuOpen}
@@ -114,7 +142,16 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
               setMenuOpen((open) => !open);
             }}
           >
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
               <path d="M4 7h16M4 12h16M4 17h16" />
             </svg>
           </button>

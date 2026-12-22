@@ -4,7 +4,6 @@ export const privacy: Localized<DocCopy> = {
   en: {
     documentTitle: 'Privacy policy — Poof!',
     description: 'What data Poof! collects, why, who receives it and how a parent stays in control.',
-    eyebrow: 'Legal',
     title: 'Privacy policy',
     lead: 'Poof! turns a spoken or typed idea into a coloring page for children. We collect as little as we can. Here is exactly what, why, and who sees it.',
     tocLabel: 'On this page',
@@ -148,7 +147,6 @@ export const privacy: Localized<DocCopy> = {
     documentTitle: 'Politique de confidentialité — Poof!',
     description:
       'Quelles données Poof! collecte, pourquoi, qui les reçoit et comment un parent garde la main.',
-    eyebrow: 'Mentions légales',
     title: 'Politique de confidentialité',
     lead: 'Poof! transforme une idée dite ou écrite en coloriage pour les enfants. Nous collectons le moins de données possible. Voici précisément quoi, pourquoi, et qui les voit.',
     tocLabel: 'Sur cette page',

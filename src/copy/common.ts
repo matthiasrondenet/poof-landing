@@ -10,6 +10,7 @@ interface Common {
   badgeSoon: string;
   badgeLabel: string;
   getApp: string;
+  notify: string;
   privacy: string;
   terms: string;
   deleteAccount: string;
@@ -31,6 +32,7 @@ export const common: Localized<Common> = {
     badgeSoon: 'Coming soon',
     badgeLabel: 'Android',
     getApp: 'Get the app',
+    notify: 'Notify me',
     privacy: 'Privacy policy',
     terms: 'Terms of use',
     deleteAccount: 'Delete your account',
@@ -50,6 +52,7 @@ export const common: Localized<Common> = {
     badgeSoon: 'Bientôt',
     badgeLabel: 'Android',
     getApp: 'Obtenir l’app',
+    notify: 'Me prévenir',
     privacy: 'Confidentialité',
     terms: 'Conditions d’utilisation',
     deleteAccount: 'Supprimer votre compte',

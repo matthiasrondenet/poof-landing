@@ -18,14 +18,13 @@ export const DeleteAccount: React.FC = () => {
 
   return (
     <Layout>
-      <LegalHero eyebrow={t.eyebrow} title={t.title} lead={t.lead} />
+      <LegalHero title={t.title} lead={t.lead} />
       <div className="legal">
         <div className="wrap single">
           <article className="doc">
             <section className="delete-card" id="delete-account">
               <div className="del-ways">
                 <div className="del-way">
-                  <span className="eyebrow">{t.inAppKicker}</span>
                   <h3>{t.inAppTitle}</h3>
                   <ol>
                     {t.inAppSteps.map((step) => (
@@ -35,7 +34,6 @@ export const DeleteAccount: React.FC = () => {
                   <p className="muted">{t.inAppNote}</p>
                 </div>
                 <div className="del-way">
-                  <span className="eyebrow">{t.emailKicker}</span>
                   <h3>{t.emailTitle}</h3>
                   <p>{t.emailText}</p>
                   <div className="copy-row">

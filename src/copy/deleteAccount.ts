@@ -3,14 +3,11 @@ import type { Localized } from './types.ts';
 interface DeleteCopy {
   documentTitle: string;
   description: string;
-  eyebrow: string;
   title: string;
   lead: string;
-  inAppKicker: string;
   inAppTitle: string;
   inAppSteps: string[];
   inAppNote: string;
-  emailKicker: string;
   emailTitle: string;
   emailText: string;
   copy: string;
@@ -28,10 +25,8 @@ export const deleteAccount: Localized<DeleteCopy> = {
   en: {
     documentTitle: 'Delete your account — Poof!',
     description: 'How to delete your Poof! account and what happens to your data.',
-    eyebrow: 'Account & data',
     title: 'Delete your Poof! account',
     lead: 'A parent can delete the account and its data at any time, from the app or by writing to us.',
-    inAppKicker: 'Option 1',
     inAppTitle: 'In the app',
     inAppSteps: [
       'Open Poof! and go to the Settings tab. A small grown-up check opens first.',
@@ -40,7 +35,6 @@ export const deleteAccount: Localized<DeleteCopy> = {
     ],
     inAppNote:
       'The app signs out and goes back to using the phone without an account. The pages saved on the phone stay.',
-    emailKicker: 'Option 2',
     emailTitle: 'By email',
     emailText:
       'No access to the app any more? Write to us from the email address of the account, and we delete it for you.',
@@ -68,10 +62,8 @@ export const deleteAccount: Localized<DeleteCopy> = {
   fr: {
     documentTitle: 'Supprimer votre compte — Poof!',
     description: 'Comment supprimer votre compte Poof! et ce qui arrive à vos données.',
-    eyebrow: 'Compte et données',
     title: 'Supprimer votre compte Poof!',
     lead: 'Un parent peut supprimer le compte et ses données à tout moment, depuis l’app ou en nous écrivant.',
-    inAppKicker: 'Option 1',
     inAppTitle: 'Dans l’app',
     inAppSteps: [
       'Ouvrez Poof! et allez dans l’onglet Réglages. Une petite vérification d’adulte s’ouvre d’abord.',
@@ -80,7 +72,6 @@ export const deleteAccount: Localized<DeleteCopy> = {
     ],
     inAppNote:
       'L’app se déconnecte et revient à l’utilisation du téléphone sans compte. Les pages enregistrées sur le téléphone restent.',
-    emailKicker: 'Option 2',
     emailTitle: 'Par e-mail',
     emailText:
       'Vous n’avez plus accès à l’app ? Écrivez-nous depuis l’adresse e-mail du compte, et nous le supprimons pour vous.',
